@@ -1,0 +1,14 @@
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\bin\Debug\net10.0\VanocniDilnicka.exe
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\bin\Debug\net10.0\VanocniDilnicka.deps.json
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\bin\Debug\net10.0\VanocniDilnicka.runtimeconfig.json
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\bin\Debug\net10.0\VanocniDilnicka.dll
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\bin\Debug\net10.0\VanocniDilnicka.pdb
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.AssemblyInfoInputs.cache
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.AssemblyInfo.cs
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.csproj.CoreCompileInputs.cache
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.dll
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\refint\VanocniDilnicka.dll
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.pdb
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.genruntimeconfig.cache
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\ref\VanocniDilnicka.dll

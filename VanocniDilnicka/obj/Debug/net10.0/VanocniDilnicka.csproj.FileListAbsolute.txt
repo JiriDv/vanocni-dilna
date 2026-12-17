@@ -12,3 +12,4 @@ D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\refint\VanocniDi
 D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.pdb
 D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.genruntimeconfig.cache
 D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\ref\VanocniDilnicka.dll
+D:\Dvorak_C2a\VanocniDilnicka\VanocniDilnicka\obj\Debug\net10.0\VanocniDilnicka.sourcelink.json
